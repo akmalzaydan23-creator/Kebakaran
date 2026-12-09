@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Karhutla Bukan Sekadar Musibah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e6e8e1;--surface:#f1f2ec;--ink:#24231f;--muted:#5d5c53;--moss:#34553a;--ember:#b4540f;--line:#c4c7bb;--haze1:#c9cdc2;--haze2:#aeb3a6;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1c19;--surface:#252621;--ink:#e8e8e0;--muted:#a3a398;--moss:#8fb892;--ember:#e8914d;--line:#3a3b35;--haze1:#2a2b26;--haze2:#33342e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#1b1c19;--surface:#252621;--ink:#e8e8e0;--muted:#a3a398;--moss:#8fb892;--ember:#e8914d;--line:#3a3b35;--haze1:#2a2b26;--haze2:#33342e;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.125rem/1.7 "Source Serif 4",Georgia,serif}
+h1,h2,h3,button{font-family:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:68ch;margin:0 auto;padding:0 1.25rem}
+.hero{position:relative;overflow:hidden;padding:4.5rem 0 4rem;background:radial-gradient(60% 80% at 20% 30%,var(--haze2),transparent 70%),radial-gradient(50% 70% at 85% 60%,var(--haze1),transparent 70%),var(--bg);border-bottom:1px solid var(--line)}
+.hero::after{content:"";position:absolute;inset:auto -10% -30% -10%;height:60%;background:radial-gradient(50% 60% at 50% 100%,color-mix(in srgb,var(--ember) 35%,transparent),transparent 70%);animation:glow 7s ease-in-out infinite alternate}
+@keyframes glow{from{opacity:.45}to{opacity:.9}}
+.hero .wrap{position:relative;z-index:1}
+h1{font-size:clamp(2.4rem,8vw,4.4rem);line-height:1.02;font-weight:800;letter-spacing:-.025em;margin:0 0 1.25rem}
+.lead{font-size:1.25rem;color:var(--muted);margin:0 0 1.5rem;max-width:52ch}
+.by{font:500 .95rem "Bricolage Grotesque",sans-serif;color:var(--muted)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav ul{display:flex;gap:1.25rem;overflow-x:auto;list-style:none;margin:0 auto;padding:.7rem 1.25rem;max-width:68ch}
+nav a{font:500 .95rem "Bricolage Grotesque",sans-serif;color:var(--muted);text-decoration:none;white-space:nowrap}
+nav a:hover,nav a:focus-visible{color:var(--ember)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+section{padding:3.5rem 0 1rem}
+h2{font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.15;letter-spacing:-.015em;margin:0 0 1.25rem}
+h3{font-size:1.25rem;margin:2rem 0 .5rem}
+p{margin:0 0 1.15rem}
+.chain{display:grid;grid-template-columns:repeat(2,1fr);gap:.6rem;margin:1.5rem 0 1rem}
+@media(min-width:620px){.chain{grid-template-columns:repeat(4,1fr)}}
+.chain button{all:unset;box-sizing:border-box;cursor:pointer;padding:.8rem .9rem;border:1.5px solid var(--line);border-radius:6px;background:var(--surface);font:600 .98rem/1.25 "Bricolage Grotesque",sans-serif;display:flex;flex-direction:column;gap:.35rem;min-height:5rem}
+.chain button span{font-weight:500;font-size:.8rem;color:var(--muted)}
+.chain button[aria-selected="true"]{border-color:var(--ember);background:color-mix(in srgb,var(--ember) 12%,var(--surface))}
+.chain button:focus-visible,a:focus-visible{outline:3px solid var(--moss);outline-offset:2px}
+.panel{border-left:4px solid var(--ember);padding:.4rem 0 .4rem 1.1rem;margin-bottom:1.5rem}
+.panel h3{margin:.2rem 0 .3rem}
+.panel dl{margin:0}.panel dt{font:700 .95rem "Bricolage Grotesque",sans-serif;color:var(--moss);margin-top:.9rem}
+.panel dd{margin:.15rem 0 0}
+.panel p.cap{font-size:.95rem;color:var(--muted)}
+.ar{font:400 1.7rem/2.1 Amiri,"Traditional Arabic","Noto Naskh Arabic",serif;direction:rtl;text-align:right;margin:0 0 .5rem;font-style:normal;color:var(--ink)}
+.sub{font:500 .98rem/1.5 "Bricolage Grotesque",sans-serif;color:var(--muted);margin:2.2rem 0 .2rem}
+blockquote{margin:1.5rem 0;padding:.2rem 0 .2rem 1.1rem;border-left:4px solid var(--moss);font-style:italic}
+blockquote cite{display:block;font-style:normal;font-size:.9rem;color:var(--muted);margin-top:.3rem}
+.tw{overflow-x:auto;margin:1.25rem 0}
+table{border-collapse:collapse;width:100%;min-width:30rem;font-size:1rem}
+th,td{text-align:left;padding:.65rem .7rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:700 .9rem "Bricolage Grotesque",sans-serif;color:var(--moss)}
+ul.plain{padding-left:1.2rem}
+ul.plain li{margin-bottom:.7rem}
+.note{font-size:.95rem;color:var(--muted)}
+footer{margin-top:3rem;padding:2rem 0 3rem;border-top:1px solid var(--line);font-size:.95rem;color:var(--muted)}
+footer ul{padding-left:1.1rem}
+@media(prefers-reduced-motion:reduce){.hero::after{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+<div class="wrap">
+<h1>Karhutla bukan sekadar musibah</h1>
+<p class="lead">Asap yang kita hirup bermula dari keputusan di balik meja perizinan. Halaman ini menelusuri jalurnya, dari sudut pandang Islam dan hukum Indonesia.</p>
+<p class="by">Muhammad Akmal Zaydan, Teknik Elektro, Universitas Andalas</p>
+</div>
+</header>
+<nav><ul>
+<li><a href="#alur">Alur kejadian</a></li>
+<li><a href="#artikel">Artikel</a></li>
+<li><a href="#dalil">Dalil dan pasal</a></li>
+<li><a href="#solusi">Solusi</a></li>
+<li><a href="#pustaka">Pustaka</a></li>
+</ul></nav>
+<main>
+<section id="alur"><div class="wrap">
+<h2>Dari meja izin ke titik api</h2>
+<p>Pilih satu tahap untuk melihat apa yang terjadi, bagaimana Islam menilainya, dan pasal apa yang berlaku.</p>
+<div class="chain" role="tablist" aria-label="Tahapan korupsi perizinan hingga karhutla" id="chain"></div>
+<div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+</div></section>
+
+<section id="artikel"><div class="wrap">
+<h2>Karhutla bukan sekadar musibah: ketika suap perizinan membakar hutan</h2>
+<p>Setiap tahun, kabut asap kembali menyelimuti sebagian wilayah Sumatera dan Kalimantan. Anak-anak sekolah diliburkan, warga berebut masker, dan rumah sakit dipenuhi pasien gangguan pernapasan. Kita kerap menyebutnya musibah musim kemarau. Namun, sebagian besar titik api sengaja dinyalakan untuk membuka lahan secara ilegal, sebagaimana dicatat WALHI dalam tinjauan lingkungan hidupnya. Pertanyaannya: mengapa pembakaran itu bisa terus berulang tanpa konsekuensi berarti?</p>
+<h3>Dari meja perizinan ke titik api</h3>
+<p>Jawabannya sering bermula jauh dari lahan yang terbakar, yakni di meja perizinan. Kajian KPK tentang tata kelola kehutanan menunjukkan sektor perizinan rentan terhadap korupsi. Pemodal memberi suap agar izin usaha perkebunan keluar, bahkan di kawasan hutan atau gambut tebal. Dokumen AMDAL diloloskan tanpa kajian yang layak. Lahan dibuka dengan dibakar karena lebih murah, lalu pengawasan dibiarkan longgar karena pejabatnya sudah terikat kepentingan. Karhutla bukan hanya masalah api. Ia adalah masalah integritas.</p>
+<h3>Islam menyebutnya fasad</h3>
+<p>Dalam Al-Qur’an, Allah berfirman bahwa kerusakan di darat dan di laut tampak akibat ulah tangan manusia (QS. Ar-Rum: 41). Ayat ini seperti memotret kabut asap kita hari ini: bencana yang lahir dari keserakahan, bukan sekadar takdir alam. Larangan serupa hadir di QS. Al-A’raf ayat 56.</p>
+<p>Islam juga tegas soal korupsi. Rasulullah SAW melaknat pemberi dan penerima suap (HR. Abu Dawud dan At-Tirmidzi). QS. Al-Baqarah ayat 188 melarang memakan harta dengan cara batil, termasuk menyuap penguasa. Keuntungan dari izin hasil suap yang dipakai membakar hutan tergolong harta haram.</p>
+<p>Inilah kejahatan ganda itu: suap merusak keadilan, pembakaran merusak alam. Keduanya melanggar maqashid al-syari’ah, yaitu menjaga jiwa karena asap mengancam kesehatan, menjaga harta karena aset dan ekonomi warga rusak, serta menjaga lingkungan.</p>
+<h3>Jabatan adalah amanah</h3>
+<p>Hadis riwayat Al-Bukhari dan Muslim mengingatkan bahwa setiap pemimpin akan dimintai pertanggungjawaban atas yang dipimpinnya. Dalam kaidah fikih, kebijakan pemimpin terhadap rakyat harus berorientasi pada kemaslahatan. Pejabat yang menjual izin lahan demi imbalan telah mengkhianati amanah itu, kepada publik di dunia dan kepada Allah di akhirat.</p>
+<h3>Hukum kita sebenarnya sudah cukup tegas</h3>
+<p>UU Kehutanan melarang pembakaran hutan dengan ancaman penjara hingga 15 tahun. UU PPLH melarang pembukaan lahan dengan membakar, dengan pidana 3 sampai 10 tahun, dan menganut tanggung jawab mutlak bagi pemegang izin. UU Tipikor menjerat suap dan penyalahgunaan wewenang. Tantangannya ada pada penegakan yang konsisten dan terpadu, bukan pada ketiadaan aturan.</p>
+<h3>Penutup</h3>
+<p>Asap yang kita hirup bukan sekadar sisa pembakaran, melainkan jejak keputusan yang diambil di balik meja. Selama izin masih bisa dibeli, hutan akan terus mudah dibakar. Menjaga alam berarti juga menjaga kejujuran, dan keduanya sama-sama amanah yang kelak dipertanggungjawabkan.</p>
+</div></section>
+
+<section id="dalil"><div class="wrap">
+<h2>Dalil dan pasal</h2>
+<p class="sub">Larangan merusak alam (fasad)</p>
+<blockquote><p class="ar" lang="ar" dir="rtl">ظَهَرَ الْفَسَادُ فِي الْبَرِّ وَالْبَحْرِ بِمَا كَسَبَتْ أَيْدِي النَّاسِ لِيُذِيقَهُم بَعْضَ الَّذِي عَمِلُوا لَعَلَّهُمْ يَرْجِعُونَ</p>“Telah tampak kerusakan di darat dan di laut disebabkan karena perbuatan tangan manusia; Allah menghendaki agar mereka merasakan sebagian dari (dampak) perbuatan mereka, agar mereka kembali (ke jalan yang benar).”<cite>QS. Ar-Rum [30]: 41</cite></blockquote>
+<blockquote><p class="ar" lang="ar" dir="rtl">وَلَا تُفْسِدُوا فِي الْأَرْضِ بَعْدَ إِصْلَاحِهَا وَادْعُوهُ خَوْفًا وَطَمَعًا ۚ إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ</p>“Dan janganlah kamu membuat kerusakan di muka bumi, sesudah (Allah) memperbaikinya dan berdoalah kepada-Nya dengan rasa takut (tidak diterima) dan harapan (dikabulkan). Sesungguhnya rahmat Allah amat dekat kepada orang-orang yang berbuat baik.”<cite>QS. Al-A’raf [7]: 56</cite></blockquote>
+<blockquote><p class="ar" lang="ar" dir="rtl">وَلَا تَبْغِ الْفَسَادَ فِي الْأَرْضِ ۖ إِنَّ اللَّهَ لَا يُحِبُّ الْمُفْسِدِينَ</p>“…dan janganlah kamu berbuat kerusakan di (muka) bumi. Sesungguhnya Allah tidak menyukai orang-orang yang berbuat kerusakan.”<cite>QS. Al-Qasas [28]: 77</cite></blockquote>
+<p class="sub">Larangan suap dan khianat</p>
+<blockquote><p class="ar" lang="ar" dir="rtl">وَلَا تَأْكُلُوا أَمْوَالَكُم بَيْنَكُم بِالْبَاطِلِ وَتُدْلُوا بِهَا إِلَى الْحُكَّامِ لِتَأْكُلُوا فَرِيقًا مِّنْ أَمْوَالِ النَّاسِ بِالْإِثْمِ وَأَنتُمْ تَعْلَمُونَ</p>“Dan janganlah kamu makan harta di antara kamu dengan jalan yang batil, dan (janganlah) kamu menyuap dengan harta itu kepada para hakim/pemimpin, dengan maksud agar kamu dapat memakan sebagian harta orang lain itu dengan dosa, padahal kamu mengetahui.”<cite>QS. Al-Baqarah [2]: 188</cite></blockquote>
+<blockquote><p class="ar" lang="ar" dir="rtl">لَعَنَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ الرَّاشِيَ وَالْمُرْتَشِيَ</p>Rasulullah SAW melaknat orang yang memberi suap (al-rasyi) dan orang yang menerima suap (al-murtasyi).<cite>HR. Abu Dawud no. 3580 dan At-Tirmidzi no. 1337</cite></blockquote>
+<blockquote><p class="ar" lang="ar" dir="rtl">وَمَن يَغْلُلْ يَأْتِ بِمَا غَلَّ يَوْمَ الْقِيَامَةِ</p>“…Barangsiapa berkhianat (dalam urusan harta rampasan perang), niscaya pada hari Kiamat dia akan datang membawa apa yang dikhianatkannya itu…”<cite>QS. Ali ’Imran [3]: 161, dasar larangan ghulul</cite></blockquote>
+<p class="sub">Amanah dan kepemimpinan</p>
+<blockquote><p class="ar" lang="ar" dir="rtl">إِنَّ اللَّهَ يَأْمُرُكُمْ أَن تُؤَدُّوا الْأَمَانَاتِ إِلَىٰ أَهْلِهَا</p>“Sesungguhnya Allah menyuruhmu menyampaikan amanat kepada yang berhak menerimanya…”<cite>QS. An-Nisa [4]: 58</cite></blockquote>
+<blockquote><p class="ar" lang="ar" dir="rtl">كُلُّكُمْ رَاعٍ وَكُلُّكُمْ مَسْئُولٌ عَنْ رَعِيَّتِهِ</p>“Setiap kalian adalah pemimpin dan setiap kalian akan dimintai pertanggungjawaban atas kepemimpinannya.”<cite>HR. Al-Bukhari no. 893 dan Muslim no. 1829</cite></blockquote>
+<blockquote><p class="ar" lang="ar" dir="rtl">تَصَرُّفُ الْإِمَامِ عَلَى الرَّعِيَّةِ مَنُوطٌ بِالْمَصْلَحَةِ</p>“Kebijakan dan tindakan seorang pemimpin terhadap rakyatnya harus diorientasikan pada kemaslahatan publik.”<cite>Kaidah fikih, Al-Suyuthi, Al-Asybah wa al-Nadhair</cite></blockquote>
+<p class="sub">Ringkasan dalil dan pasal</p>
+<div class="tw"><table>
+<thead><tr><th>Perbuatan</th><th>Dalam Islam</th><th>Dalam hukum Indonesia</th></tr></thead>
+<tbody>
+<tr><td>Membakar hutan dan lahan</td><td>Fasad, haram</td><td>UU Kehutanan Pasal 50 ayat (3) huruf d dan 78 ayat (3); UU PPLH Pasal 69 ayat (1) huruf h dan 108</td></tr>
+<tr><td>Suap perizinan</td><td>Riswah, dilaknat</td><td>UU Tipikor Pasal 5 dan 12</td></tr>
+<tr><td>Menyalahgunakan jabatan</td><td>Khiyanah atas amanah, ghulul</td><td>UU Tipikor Pasal 2 dan 3</td></tr>
+<tr><td>Konsesi terbakar</td><td>Tanggung jawab (mas’uliyyah)</td><td>UU PPLH Pasal 88, tanggung jawab mutlak</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section id="solusi"><div class="wrap">
+<h2>Apa yang bisa dilakukan</h2>
+<ul class="plain">
+<li><strong>Pembenahan nilai.</strong> Tanamkan integritas dan rasa takut kepada Allah dalam pelatihan aparatur perizinan, dan suarakan fikih lingkungan (Fiqh al-Bi’ah) dari mimbar keagamaan.</li>
+<li><strong>Penegakan hukum terpadu.</strong> Jerat kasus sekaligus dengan UU Tipikor, UU PPLH, dan UU Kehutanan, disertai kewajiban pemulihan lingkungan dan perampasan aset.</li>
+<li><strong>Perizinan yang transparan.</strong> Gunakan sistem perizinan digital berbasis peta yang terbuka bagi publik, dan libatkan warga serta LSM dalam verifikasi lapangan AMDAL.</li>
+</ul>
+<p class="note">Catatan: gambaran alur di halaman ini bersifat analisis dari makalah, bukan putusan pengadilan terhadap pihak tertentu.</p>
+</div></section>
+</main>
+
+<footer id="pustaka"><div class="wrap">
+<h2 style="font-size:1.3rem">Daftar pustaka</h2>
+<ul>
+<li>Kementerian Agama RI. 2019. <em>Al-Qur’an dan Terjemahannya</em>. Jakarta.</li>
+<li>Abu Dawud. 2009. <em>Sunan Abu Dawud</em>. Beirut: Dar al-Kutub al-’Ilmiyyah.</li>
+<li>Al-Bukhari. 2002. <em>Shahih al-Bukhari</em>. Beirut: Dar Ibn Katsir.</li>
+<li>Al-Suyuthi. 1990. <em>Al-Asybah wa al-Nadhair</em>. Beirut: Dar al-Kutub al-’Ilmiyyah.</li>
+<li>Komisi Pemberantasan Korupsi. 2022. <em>Laporan Kajian Tata Kelola Kehutanan dan Kerentanan Korupsi Perizinan</em>. Jakarta.</li>
+<li>Shihab, M. Quraish. 2012. <em>Tafsir Al-Misbah</em>. Jakarta: Lentera Hati.</li>
+<li>WALHI. 2023. <em>Tinjauan Lingkungan Hidup WALHI 2023</em>. Jakarta.</li>
+<li>UU No. 41 Tahun 1999; UU No. 32 Tahun 2009; UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001.</li>
+</ul>
+<p>Makalah Agama, Program Studi Teknik Elektro, Fakultas Teknik, Universitas Andalas. Dosen pengampu: Dr. Lara Agnesta Putri, M.Pd.I.</p>
+</div></footer>
+
+<script>
+var steps=[
+{t:"Izin dibeli",s:"Tahap 1",a:"Pejabat menerima suap atau gratifikasi untuk meloloskan izin usaha perkebunan di kawasan hutan lindung atau gambut tebal.",i:"Riswah. Pemberi dan penerima suap dilaknat (HR. Abu Dawud dan At-Tirmidzi); lihat juga QS. Al-Baqarah: 188.",h:"UU Tipikor Pasal 5 dan 12."},
+{t:"AMDAL diloloskan",s:"Tahap 2",a:"Dokumen AMDAL dipalsukan atau lolos tanpa pengujian ekologis yang valid.",i:"Khiyanah, pengkhianatan atas amanah jabatan. Setiap pemimpin dimintai pertanggungjawaban (HR. Al-Bukhari dan Muslim).",h:"UU Tipikor Pasal 3, penyalahgunaan kewenangan karena jabatan."},
+{t:"Lahan dibakar",s:"Tahap 3",a:"Demi menekan biaya pembukaan lahan, korporasi memilih membakar secara sengaja.",i:"Fasad fil ’ardh, perusakan di muka bumi (QS. Ar-Rum: 41; QS. Al-A’raf: 56).",h:"UU Kehutanan Pasal 50 ayat (3) huruf d dan 78 ayat (3); UU PPLH Pasal 69 ayat (1) huruf h dan 108."},
+{t:"Pengawasan dibiarkan",s:"Tahap 4",a:"Karena konflik kepentingan, pengawasan lapangan diabaikan dan pembakaran tidak ditindak tegas.",i:"Kebijakan pemimpin harus berorientasi pada kemaslahatan rakyat (kaidah tasharruf al-imam).",h:"UU PPLH Pasal 88, tanggung jawab mutlak bagi pemegang izin."}];
+var chain=document.getElementById("chain"),panel=document.getElementById("panel");
+function show(n){
+ var b=chain.children;
+ for(var k=0;k<b.length;k++){b[k].setAttribute("aria-selected",k===n?"true":"false")}
+ var d=steps[n];
+ panel.innerHTML="<h3></h3><p></p><dl><dt>Dalam Islam</dt><dd></dd><dt>Dalam hukum Indonesia</dt><dd></dd></dl>";
+ panel.querySelector("h3").textContent=d.s+": "+d.t;
+ panel.querySelector("p").textContent=d.a;
+ var dd=panel.querySelectorAll("dd");dd[0].textContent=d.i;dd[1].textContent=d.h;
+}
+steps.forEach(function(d,n){
+ var b=document.createElement("button");b.type="button";b.setAttribute("role","tab");
+ b.innerHTML="<span></span>"+"<b></b>";
+ b.querySelector("span").textContent=d.s;b.querySelector("b").textContent=d.t;
+ b.addEventListener("click",function(){show(n)});chain.appendChild(b);
+});
+show(0);
+</script>
+</body>
+</html>
